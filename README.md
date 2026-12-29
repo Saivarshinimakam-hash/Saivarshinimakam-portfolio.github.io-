@@ -16,11 +16,14 @@ configured email application; it does not send data to a server.
 
 ## Publish with GitHub Pages
 
-For the account-level URL `https://saivarshinimakam-hash.github.io/`, create a
-public repository named `Saivarshinimakam-hash.github.io`, push this
-repository's `main` branch, then set **Settings → Pages → Build and deployment
-→ Source** to **GitHub Actions**. The workflow deploys the repository root on
-push and can also be started manually with `workflow_dispatch`.
+The selected public repository, `Saivarshinimakam-portfolio.github.io-`, will
+publish as
+`https://saivarshinimakam-hash.github.io/Saivarshinimakam-portfolio.github.io-/`.
+This is a project-site URL; an account-level site would require a repository
+named `Saivarshinimakam-hash.github.io`. Set **Settings → Pages → Build and
+deployment → Source** to **GitHub Actions**. The workflow deploys the
+repository root on push and can also be started manually with
+`workflow_dispatch`.
 
 The resume button points to the supplied Google Drive file. Its sharing
 permission must allow intended viewers to download it.
